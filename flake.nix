@@ -23,7 +23,10 @@
 
           src = ./.;
 
-          nativeBuildInputs = [ pkgs.hugo ];
+          nativeBuildInputs = with pkgs; [
+            dart-sass
+            hugo
+          ];
 
           buildPhase = ''
             rm -rf public
